@@ -1,0 +1,1 @@
+ALTER TABLE public.forms ADD COLUMN settings jsonb DEFAULT null;

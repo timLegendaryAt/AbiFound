@@ -1,0 +1,1 @@
+ALTER TYPE public.form_element_type ADD VALUE IF NOT EXISTS 'hang_screen';

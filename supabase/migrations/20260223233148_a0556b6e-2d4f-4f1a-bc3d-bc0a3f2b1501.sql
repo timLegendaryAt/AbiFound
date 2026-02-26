@@ -1,0 +1,1 @@
+ALTER TABLE public.profiles ALTER COLUMN onboarding_completed SET DEFAULT true;

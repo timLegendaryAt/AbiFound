@@ -1,0 +1,1 @@
+ALTER TABLE public.user_relationships ADD COLUMN priority integer DEFAULT 5;

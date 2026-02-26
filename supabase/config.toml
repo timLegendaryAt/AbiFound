@@ -1,0 +1,109 @@
+project_id = "zerjlcrcpobqbxylqaqa"
+
+[functions.abi-platform-api]
+verify_jwt = false
+
+[functions.abi-platform-sync]
+verify_jwt = false
+
+[functions.delete-user]
+verify_jwt = false
+
+[functions.send-external-update]
+verify_jwt = false
+
+[functions.send-dd-update]
+verify_jwt = false
+
+[functions.process-task-reminders]
+verify_jwt = false
+
+[functions.validate-share-link]
+verify_jwt = false
+
+[functions.invite-team-member]
+verify_jwt = false
+
+[functions.analyze-json]
+verify_jwt = false
+
+[functions.redesign-json]
+verify_jwt = false
+
+[functions.automagic-agent]
+verify_jwt = false
+
+[functions.send-auth-email]
+verify_jwt = false
+
+[functions.elevenlabs-scribe-token]
+verify_jwt = false
+
+[functions.public-report-data]
+verify_jwt = false
+
+[functions.sync-availability]
+verify_jwt = false
+
+[functions.respond-meeting-proposal]
+verify_jwt = false
+
+[functions.submit-founder-ingest]
+verify_jwt = false
+
+[functions.admin-resync-ingest]
+verify_jwt = false
+
+[functions.ensure-relationship-company]
+verify_jwt = false
+
+[functions.submit-partner-signup]
+verify_jwt = false
+
+[functions.receive-inbound-email]
+verify_jwt = false
+
+[functions.scheduling-agent]
+verify_jwt = false
+
+[functions.send-outbound-meeting]
+verify_jwt = false
+
+[functions.abi-chat]
+verify_jwt = false
+
+[functions.intent-classifier]
+verify_jwt = false
+
+[functions.send-firm-message-to-abivc]
+verify_jwt = false
+
+[functions.google-oauth-start]
+verify_jwt = false
+
+[functions.google-oauth-callback]
+verify_jwt = false
+
+[functions.google-calendar-sync]
+verify_jwt = false
+
+[functions.google-calendar-events]
+verify_jwt = false
+
+[functions.workflow-planner]
+verify_jwt = false
+
+[functions.workflow-executor]
+verify_jwt = false
+
+[functions.process-workflow-reminders]
+verify_jwt = false
+
+[functions.calendar-summary]
+verify_jwt = false
+
+[functions.calendar-manage]
+verify_jwt = false
+
+[functions.action-router]
+verify_jwt = false

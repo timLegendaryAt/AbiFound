@@ -1,0 +1,1 @@
+ALTER TABLE firm_channels ADD COLUMN IF NOT EXISTS external_company_uuid uuid;
